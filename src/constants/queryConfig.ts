@@ -1,0 +1,9 @@
+const SECONDS_PER_MINUTE = 60;
+const MILLISECONDS_PER_SECOND = 1_000;
+
+export const QUERY_CONFIG = {
+  retryCount: 2,
+  retryBaseDelayMs: MILLISECONDS_PER_SECOND,
+  retryMaxDelayMs: 10 * MILLISECONDS_PER_SECOND,
+  gcTimeMs: 5 * SECONDS_PER_MINUTE * MILLISECONDS_PER_SECOND,
+} as const;

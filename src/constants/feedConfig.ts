@@ -1,0 +1,21 @@
+export const FEED_CONFIG = {
+  pageSize: 10,
+  coverAspectRatio: 16 / 9,
+  postPreviewMaxLength: 120,
+  skeletonItemCount: 5,
+  staleTimeMs: 30_000,
+  endReachedThreshold: 0.4,
+  authorAvatarSize: 36,
+  skeleton: {
+    coverHeight: 195,
+    statBlockWidth: 60,
+    textLineHeight: 14,
+    metaLineHeight: 12,
+    titleLineHeight: 18,
+    authorNameWidthPercent: '55%' as const,
+    authorMetaWidthPercent: '35%' as const,
+    titleWidthPercent: '80%' as const,
+    bodyLine1WidthPercent: '90%' as const,
+    bodyLine2WidthPercent: '65%' as const,
+  },
+} as const;
